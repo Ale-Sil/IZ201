@@ -10,7 +10,7 @@ namespace Leason1
         {
             var result = 0.0;
 
-            foreach (var elem in numbers)
+            foreach (var elem in numbers) 
             {
                 result += elem;
             }
@@ -51,12 +51,12 @@ namespace Leason1
 
         public double Factorial(int number)
         {
-            int result = 1;
+            double result = 1;
 
             for(int i = number; i > 1; i--)
             {
                 result *= i;
-            }
+            }            
 
             return result;
         }
