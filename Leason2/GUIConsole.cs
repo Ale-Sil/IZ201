@@ -29,41 +29,43 @@ namespace Leason2
                 {
                     
                     case "factorial" or "1":
-                        Console.Write("Enter a single number for which you want to calculate the factorial: ");
+                        Console.Write("[FAC] Enter a single number for which you want to calculate the factorial: ");
                         Num = Convert.ToInt32(Console.ReadLine());
-                        Console.WriteLine(Factorial(Num));
+                        Console.WriteLine("Answer: {0}", Factorial(Num));
 
                         break;
                     case "max" or "2":
-                        Console.Write("Enter an array of characters, separated by spaces: ");
+                        Console.Write("[MAX] Enter an array of characters, separated by spaces: ");
                         input = Console.ReadLine() ?? "";
                         arrNum = input
                             .Split(' ', StringSplitOptions.RemoveEmptyEntries)
                             .Select(double.Parse)
                             .ToArray();
 
-                        Console.WriteLine(Max(arrNum));
+                        Console.WriteLine("Answer: {0}", Max(arrNum));
 
                         break;
                     case "min" or "3":
-                        Console.Write("Enter an array of characters, separated by spaces: ");
+                        Console.Write("[MIN] Enter an array of characters, separated by spaces: ");
                         input = Console.ReadLine() ?? "";
                         arrNum = input
                             .Split(' ', StringSplitOptions.RemoveEmptyEntries)
                             .Select(double.Parse)
 
-                            .ToArray(); Console.WriteLine(Min(arrNum));
+                            .ToArray(); 
+                        
+                        Console.WriteLine("Answer: {0}", Min(arrNum));
 
                         break;
                     case "sum" or "4":
-                        Console.Write("Enter an array of characters, separated by spaces: ");
+                        Console.Write("[SUM] Enter an array of characters, separated by spaces: ");
                         input = Console.ReadLine() ?? "";
                         arrNum = input
                             .Split(' ', StringSplitOptions.RemoveEmptyEntries)
                             .Select(double.Parse)
                             .ToArray();
 
-                        Console.WriteLine(Sum(arrNum));
+                        Console.WriteLine("Answer: {0}", Sum(arrNum));
 
                         break;
                     case "clean" or "5":
